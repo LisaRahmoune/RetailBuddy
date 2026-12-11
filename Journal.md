@@ -26,5 +26,10 @@ unzip -n retailbuddy.zip
 ```bash
 rm retailbuddy.zip
 ```
+## Step 2: Define the components
 
-Create all the componenet of the project. We need to have : Products, Suppliers, 
+Create all the componenet of the project. We need to have : Products, Suppliers, Clients, Orders and a Main Page 
+
+## Step 3: Authentification
+
+Depnding on the rôle, each person logging into the app will have access to a certain type of information
